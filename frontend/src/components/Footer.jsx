@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { HeartHandshake, Leaf, Mail, MapPin } from 'lucide-react'
+import { Heart, HeartHandshake, Leaf, Mail, MapPin } from 'lucide-react'
 
 const CURRENT_YEAR = new Date().getFullYear()
 
@@ -86,6 +86,23 @@ export default function Footer() {
               Donation Standards
             </Link>
           </div>
+        </div>
+      </div>
+
+      {/* Creator credit — very bottom of every page */}
+      <div className="border-t border-white/10 bg-black/25">
+        <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 px-4 py-4 text-center sm:px-6 lg:px-8">
+          <p className="text-sm font-medium tracking-wide text-cream-200/90">
+            Made By{' '}
+            <span className="font-display text-base font-bold text-white">
+              Adii Narhe
+            </span>
+          </p>
+          <Heart
+            className="h-4 w-4 shrink-0 text-forest-500"
+            fill="currentColor"
+            aria-hidden="true"
+          />
         </div>
       </div>
     </footer>
