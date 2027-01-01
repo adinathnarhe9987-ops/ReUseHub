@@ -1,3 +1,4 @@
+
 from datetime import datetime
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -13,7 +14,16 @@ class DonationBase(BaseModel):
 
 
 class DonationCreate(DonationBase):
-    donor_id: int
+    pass
+
+
+class DonationUpdate(BaseModel):
+    title: str | None = Field(default=None, min_length=1, max_length=150)
+    description: str | None = Field(default=None, min_length=1)
+    category: str | None = Field(default=None, min_length=1, max_length=80)
+    condition: str | None = Field(default=None, min_length=1, max_length=60)
+    location: str | None = Field(default=None, min_length=1, max_length=120)
+    image_url: str | None = Field(default=None, max_length=500)
 
 
 class DonationRead(DonationBase):

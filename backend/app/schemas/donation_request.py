@@ -9,7 +9,7 @@ class DonationRequestBase(BaseModel):
 
 
 class DonationRequestCreate(DonationRequestBase):
-    requester_id: int
+    pass
 
 
 class DonationRequestRead(DonationRequestBase):
